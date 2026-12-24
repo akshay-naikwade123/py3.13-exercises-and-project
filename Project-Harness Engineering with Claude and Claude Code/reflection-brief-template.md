@@ -7,7 +7,7 @@ Every answer below is grounded in the named local run artifact or implementation
 
 **Environment**
 
-- Model: Claude Haiku 4.5
+- Model: `claude-haiku-4-5-20251001` (Claude Haiku 4.5)
 - OS / Python: Linux / Python 3.13.18
 - Actual Claims Intake run cost: $0.1520 USD
 
