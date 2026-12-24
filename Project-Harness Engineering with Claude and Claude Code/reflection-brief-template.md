@@ -8,8 +8,8 @@ Replace each `→` with your answer. **Every answer cites at least one artifact 
 **Environment**
 
 - Model(s): claude-haiku-4-5-20251001
-- OS / Python: 3.10.14
-- Approx. API spend: 0.1520 USD
+- OS / Python: 3.13.18
+- Approx. API spend: 0.1720 USD
 
 ---
 
