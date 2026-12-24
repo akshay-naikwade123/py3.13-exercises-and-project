@@ -18,7 +18,8 @@ The written brief is [`../reflection-brief-template.md`](../reflection-brief-tem
 
 - Test evidence: `03-claude-config/pytest.txt` — 35 passed.
 - Validator evidence: `03-claude-config/validator.txt` — `OK`.
-- Required config artifacts: project `CLAUDE.md`, path-scoped rules, deploy-check skill, and plan-vs-direct-execution documentation.
+- Full config snapshot: `03-claude-config/CLAUDE.md`, `03-claude-config/.claude/`, and the linked `03-claude-config/docs/plan-mode-vs-direct-execution.md`.
+- Captured config artifacts: `03-claude-config/artifacts/`.
 
 ## 4 — Multi-Shift Quality Monitoring
 
