@@ -23,5 +23,5 @@ The written brief is [`../reflection-brief-template.md`](../reflection-brief-tem
 ## 4 — Multi-Shift Quality Monitoring
 
 - Test evidence: `04-shift-monitor/pytest.txt` — 33 passed.
-- Recorded run evidence: `run-shift.txt`.
+- Recorded run evidence: `run-shift.txt` — Shift C selected 17 new defects out of 40 with `--since 2026-04-01T00:00:00Z`.
 - State artifacts: `hot_state.json`, `warm.sqlite`, and `shift_scratchpad.jsonl`.
